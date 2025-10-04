@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard - The Grand Plaza Resort</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f4f6;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.2rem;
+    }
+    p.description {
+      color: #6b7280;
+      margin-bottom: 20px;
+    }
+    .grid {
+      display: grid;
+      gap: 1rem;
+    }
+    /* KPI Cards */
+    .kpi-cards {
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+    .kpi-card {
+      background: white;
+      padding: 1rem;
+      border-radius: 0.5rem;
+      box-shadow: 0 1px 3px rgb(0 0 0 / 0.1);
+      text-align: center;
+    }
+    .kpi-card h3 {
+      margin: 0 0 0.5rem 0;
+      font-weight: 600;
+    }
+    .kpi-value {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    .trend-up {
+      color: #16a34a;
+    }
+    .trend-down {
+      color: #dc2626;
+    }
+    .trend-neutral {
+      color: #6b7280;
+    }
+    /* Main container grids for charts and tables */
+    .charts-grid {
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      margin-top: 2rem;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 1px 3px rgb(0 0 0 / 0.1);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-weight: 600;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    /* Table Styling */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      padding: 0.5rem;
+      border: 1px solid #d1d5db;
+      text-align: left;
+    }
+    th {
+      background-color: #f9fafb;
+    }
+    /* Status Chip */
+    .status-chip {
+      padding: 0.2rem 0.5rem;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.8rem;
+      color: white;
+      display: inline-block;
+    }
+    .confirmed {
+      background-color: #16a34a;
+    }
+    .pending {
+      background-color: #ca8a04;
+    }
+    .cancelled {
+      background-color: #dc2626;
+    }
+  </style>
+</head>
+<body>
+  <h1>Overview Dashboard</h1>
+  <p class="description">
+    Today's snapshot and key metrics for The Grand Plaza Resort
+  </p>
+
+  <!-- KPI Cards -->
+  <div class="grid kpi-cards">
+    <div class="kpi-card">
+      <h3>Occupancy Rate</h3>
+      <div class="kpi-value">87.5%</div>
+      <div class="trend-up">+3.2%</div>
+    </div>
+    <div class="kpi-card">
+      <h3>ADR (Avg Daily Rate)</h3>
+      <div class="kpi-value">₱12,250</div>
+      <div class="trend-up">+5.8%</div>
+    </div>
+    <div class="kpi-card">
+      <h3>RevPAR</h3>
+      <div class="kpi-value">₱10,700</div>
+      <div class="trend-up">+8.9%</div>
+    </div>
+    <div class="kpi-card">
+      <h3>Total Bookings Today</h3>
+      <div class="kpi-value">23</div>
+      <div class="trend-neutral">0%</div>
+    </div>
+    <div class="kpi-card">
+      <h3>Revenue Today</h3>
+      <div class="kpi-value">₱622,500</div>
+      <div class="trend-up">+12%</div>
+    </div>
+    <div class="kpi-card">
+      <h3>Housekeeping Backlog</h3>
+      <div class="kpi-value">8 rooms</div>
+      <div class="trend-down">-3</div>
+    </div>
+  </div>
+
+  <!-- Charts and Tables -->
+  <div class="grid charts-grid" style="margin-top: 2rem;">
+    <div class="card">
+      <h2>On the Books (Next 7 Days)</h2>
+      <p>Chart placeholder here</p>
+      <!-- You can use chart.js, Google Charts or any chart library for real charts -->
+    </div>
+    <div class="card">
+      <h2>Weekly Booking Trends</h2>
+      <p>Chart placeholder here</p>
+    </div>
+    <div class="card">
+      <h2>Channel Mix</h2>
+      <p>Chart placeholder here</p>
+    </div>
+    <div class="card">
+      <h2>Housekeeping Status</h2>
+      <p>Chart placeholder here</p>
+    </div>
+    <div class="card">
+      <h2>Today's Arrivals</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Guest Name</th>
+            <th>Room</th>
+            <th>Expected Time</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ava Chen</td>
+            <td>PV-102</td>
+            <td>3:00 PM</td>
+            <td><span class="status-chip confirmed">Confirmed</span></td>
+          </tr>
+          <tr>
+            <td>Diego Romero</td>
+            <td>SV-156</td>
+            <td>4:30 PM</td>
+            <td><span class="status-chip pending">Pending</span></td>
+          </tr>
+          <tr>
+            <td>Maya Patel</td>
+            <td>BR-203</td>
+            <td>6:00 PM</td>
+            <td><span class="status-chip confirmed">Confirmed</span></td>
+          </tr>
+          <tr>
+            <td>James Wilson</td>
+            <td>FR-301</td>
+            <td>7:15 PM</td>
+            <td><span class="status-chip confirmed">Confirmed</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card" style="grid-column: span 2;">
+      <h2>Recent Changes Log</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>User</th>
+            <th>Change Description</th>
+            <th>Type</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2:45 PM</td>
+            <td>Sarah Chen</td>
+            <td>Updated rate for Premium Villa Room</td>
+            <td>Rate</td>
+          </tr>
+          <tr>
+            <td>2:30 PM</td>
+            <td>Mike Johnson</td>
+            <td>Closed availability for Dec 15-17</td>
+            <td>Availability</td>
+          </tr>
+          <tr>
+            <td>1:15 PM</td>
+            <td>Lisa Park</td>
+            <td>Added weekend rate premium for Barkada Room</td>
+            <td>Rate</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
